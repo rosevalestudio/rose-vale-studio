@@ -10,11 +10,11 @@ function displayCart() {
 
   if (cart.length === 0) {
     cartContent.innerHTML = `
-      <div class="empty-cart">
-        <h2>Your cart is empty!</h2>
-        <p>Looks like you haven't added anything yet.</p>
-      </div>
-    `;
+  <div class="empty-cart">
+    <h2>Your cart is empty!</h2>
+    <p>Looks like you haven't added anything yet.</p>
+  </div>
+`;
 
     cartSummary.hidden = true;
     return;
