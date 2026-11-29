@@ -13,10 +13,6 @@ function displayCart() {
       <div class="empty-cart">
         <h2>Your cart is empty!</h2>
         <p>Looks like you haven't added anything yet.</p>
-
-        <a href="shop.html" class="cart-button">
-          Explore the Shop
-        </a>
       </div>
     `;
 
