@@ -1,0 +1,443 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Read and submit reviews for Rose Vale Studio books, merchandise, and creative products."
+  >
+
+  <meta name="theme-color" content="#713D50">
+
+  <title>Reviews | Rose Vale Studio</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="favicon.png">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header class="site-header">
+
+    <a href="index.html" class="logo-link"
+       aria-label="Rose Vale Studio home">
+      <img src="rosevale.PNG"
+           alt="Rose Vale Studio logo"
+           class="logo">
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="shop.html">Shop</a>
+
+      <!-- PROJECTS -->
+
+      <div class="dropdown">
+
+        <button
+          class="dropbtn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="projects-menu"
+        >
+          Projects <span aria-hidden="true">✦</span>
+        </button>
+
+        <div class="dropdown-content" id="projects-menu">
+
+          <a href="The Law of the Thirteenth Clock.html">
+            The Law of the Thirteenth Clock
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- COMMUNITY -->
+
+      <div class="dropdown">
+
+        <button
+          class="dropbtn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="community-menu"
+        >
+          Community <span aria-hidden="true">✦</span>
+        </button>
+
+        <div class="dropdown-content" id="community-menu">
+
+          <a href="guest-board.html">
+            Guest Board
+          </a>
+
+          <a href="reviews.html" aria-current="page">
+            Reviews
+          </a>
+
+          <a href="voting.html">
+            Voting & Events
+          </a>
+
+        </div>
+
+      </div>
+
+      <a href="devlog.html">Dev Log</a>
+
+    </nav>
+
+  </header>
+
+
+  <!-- MAIN CONTENT -->
+
+  <main>
+
+    <!-- INTRODUCTION -->
+
+    <section class="about-hero">
+
+      <p class="eyebrow">Rose Vale Studio Community</p>
+
+      <h1>Reviews</h1>
+
+      <p class="hero-text">
+        Every creation has a story. Share your thoughts,
+        experiences, and feedback about Rose Vale Studio
+        books, artwork, and products.
+      </p>
+
+    </section>
+
+
+    <!-- REVIEW CATEGORIES -->
+
+    <section>
+
+      <div class="section-heading">
+
+        <p class="eyebrow">Your Feedback</p>
+
+        <h2>What Can You Review?</h2>
+
+      </div>
+
+      <div class="grid">
+
+        <article class="card">
+
+          <span class="card-label">01 · Publishing</span>
+
+          <h3>Books & Stories</h3>
+
+          <p>
+            Share your thoughts about novels, characters,
+            storylines, illustrations, and special editions.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-label">02 · Merchandise</span>
+
+          <h3>Physical Products</h3>
+
+          <p>
+            Review stationery, accessories, collectibles,
+            artwork, and other studio merchandise.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-label">03 · Digital</span>
+
+          <h3>Digital Products</h3>
+
+          <p>
+            Leave feedback about digital downloads,
+            printable products, and creative resources.
+          </p>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- SUBMIT REVIEW -->
+
+    <section>
+
+      <div class="section-heading">
+
+        <p class="eyebrow">Share Your Experience</p>
+
+        <h2>Write a Review</h2>
+
+      </div>
+
+      <div class="card featured">
+
+        <form id="review-form">
+
+          <label for="review-name">
+            Your Name
+          </label>
+
+          <input
+            type="text"
+            id="review-name"
+            maxlength="40"
+            placeholder="Enter your name"
+            autocomplete="name"
+            required
+          >
+
+          <label for="review-product">
+            Product or Book
+          </label>
+
+          <select id="review-product" required>
+
+            <option value="">
+              Select a product or category
+            </option>
+
+            <option value="The Law of the Thirteenth Clock">
+              The Law of the Thirteenth Clock
+            </option>
+
+            <option value="Other Books">
+              Other Books
+            </option>
+
+            <option value="Stationery">
+              Stationery
+            </option>
+
+            <option value="Accessories">
+              Accessories
+            </option>
+
+            <option value="Wall & Display">
+              Wall & Display
+            </option>
+
+            <option value="Collectibles">
+              Collectibles
+            </option>
+
+            <option value="Digital Products">
+              Digital Products
+            </option>
+
+          </select>
+
+          <label for="review-rating">
+            Your Rating
+          </label>
+
+          <select id="review-rating" required>
+
+            <option value="5">★★★★★ · Excellent</option>
+            <option value="4">★★★★ · Good</option>
+            <option value="3">★★★ · Average</option>
+            <option value="2">★★ · Below Average</option>
+            <option value="1">★ · Poor</option>
+
+          </select>
+
+          <label for="review-message">
+            Your Review
+          </label>
+
+          <textarea
+            id="review-message"
+            rows="6"
+            maxlength="1000"
+            placeholder="Tell us what you thought..."
+            required
+          ></textarea>
+
+          <p class="form-note">
+            Please keep reviews respectful, relevant,
+            and based on your own experience.
+          </p>
+
+          <button type="submit" class="button">
+            Submit Review
+          </button>
+
+        </form>
+
+      </div>
+
+    </section>
+
+
+    <!-- CUSTOMER REVIEWS -->
+
+    <section>
+
+      <div class="section-heading">
+
+        <p class="eyebrow">Community Feedback</p>
+
+        <h2>Customer Reviews</h2>
+
+        <p>
+          Read feedback shared by the Rose Vale Studio community.
+        </p>
+
+      </div>
+
+      <div
+        id="review-list"
+        aria-live="polite"
+      ></div>
+
+    </section>
+
+
+    <!-- REVIEW GUIDELINES -->
+
+    <section>
+
+      <div class="card">
+
+        <p class="eyebrow">Community Guidelines</p>
+
+        <h2>A Few Things to Remember</h2>
+
+        <ul>
+
+          <li>Keep reviews respectful and constructive.</li>
+
+          <li>Do not post personal information.</li>
+
+          <li>Reviews should reflect genuine experiences.</li>
+
+          <li>Do not submit advertisements or spam.</li>
+
+          <li>Be considerate of other readers and customers.</li>
+
+        </ul>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+
+  <footer class="site-footer">
+
+    <p>
+      © <span id="current-year"></span> Rose Vale Studio.
+      All original stories, characters, artwork, and worlds are protected.
+    </p>
+
+  </footer>
+
+
+  <!-- SCRIPTS -->
+
+  <script src="community.js"></script>
+
+  <script>
+
+    document.getElementById("current-year").textContent =
+      new Date().getFullYear();
+
+    const dropdowns = document.querySelectorAll(".dropdown");
+
+    dropdowns.forEach(function(dropdown) {
+
+      const button = dropdown.querySelector(".dropbtn");
+      const menu = dropdown.querySelector(".dropdown-content");
+
+      button.addEventListener("click", function(event) {
+
+        event.stopPropagation();
+
+        dropdowns.forEach(function(otherDropdown) {
+
+          if (otherDropdown !== dropdown) {
+
+            otherDropdown.querySelector(".dropdown-content")
+              .classList.remove("show");
+
+            otherDropdown.querySelector(".dropbtn")
+              .setAttribute("aria-expanded", "false");
+
+          }
+
+        });
+
+        const isOpen = menu.classList.toggle("show");
+
+        button.setAttribute(
+          "aria-expanded",
+          String(isOpen)
+        );
+
+      });
+
+    });
+
+    document.addEventListener("click", function(event) {
+
+      dropdowns.forEach(function(dropdown) {
+
+        if (!dropdown.contains(event.target)) {
+
+          dropdown.querySelector(".dropdown-content")
+            .classList.remove("show");
+
+          dropdown.querySelector(".dropbtn")
+            .setAttribute("aria-expanded", "false");
+
+        }
+
+      });
+
+    });
+
+    document.addEventListener("keydown", function(event) {
+
+      if (event.key === "Escape") {
+
+        dropdowns.forEach(function(dropdown) {
+
+          dropdown.querySelector(".dropdown-content")
+            .classList.remove("show");
+
+          dropdown.querySelector(".dropbtn")
+            .setAttribute("aria-expanded", "false");
+
+        });
+
+      }
+
+    });
+
+  </script>
+
+</body>
+</html>

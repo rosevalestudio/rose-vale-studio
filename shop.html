@@ -1,0 +1,320 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Explore books, stationery, accessories, collectibles, and digital products from Rose Vale Studio."
+  >
+
+  <meta name="theme-color" content="#713D50">
+
+  <title>Shop | Rose Vale Studio</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="favicon.png">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header class="site-header">
+
+    <a href="index.html" class="logo-link" aria-label="Rose Vale Studio home">
+      <img src="rosevale.PNG" alt="Rose Vale Studio logo" class="logo">
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="shop.html" aria-current="page">Shop</a>
+
+      <div class="dropdown">
+
+        <button class="dropbtn" type="button"
+          aria-expanded="false" aria-controls="projects-menu">
+          Projects <span aria-hidden="true">✦</span>
+        </button>
+
+        <div class="dropdown-content" id="projects-menu">
+          <a href="The Law of the Thirteenth Clock.html">
+            The Law of the Thirteenth Clock
+          </a>
+        </div>
+
+      </div>
+
+      <div class="dropdown">
+
+        <button class="dropbtn" type="button"
+          aria-expanded="false" aria-controls="community-menu">
+          Community <span aria-hidden="true">✦</span>
+        </button>
+
+        <div class="dropdown-content" id="community-menu">
+          <a href="guest-board.html">Guest Board</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="voting.html">Voting & Events</a>
+        </div>
+
+      </div>
+
+      <a href="devlog.html">Dev Log</a>
+
+    </nav>
+
+  </header>
+
+
+  <!-- MAIN -->
+
+  <main>
+
+    <!-- SHOP HERO -->
+
+    <section class="about-hero">
+
+      <p class="eyebrow">Rose Vale Studio Collection</p>
+
+      <h1>The Shop</h1>
+
+      <p class="hero-text">
+        Stories, stationery, artwork, and little treasures
+        inspired by original Rose Vale Studio worlds.
+      </p>
+
+      <span class="status-label">Coming Soon</span>
+
+    </section>
+
+
+    <!-- CATEGORIES -->
+
+    <section>
+
+      <div class="section-heading">
+        <p class="eyebrow">Explore the Collection</p>
+        <h2>Product Categories</h2>
+      </div>
+
+      <div class="grid">
+
+        <article class="card">
+          <span class="card-label">01</span>
+          <h3>Books</h3>
+          <p>Novels, special editions, lore books, and art books.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-label">02</span>
+          <h3>Stationery</h3>
+          <p>Stickers, bookmarks, notebooks, and washi tape.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-label">03</span>
+          <h3>Accessories</h3>
+          <p>Keychains, enamel pins, and everyday accessories.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-label">04</span>
+          <h3>Wall & Display</h3>
+          <p>Art prints, posters, and character standees.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-label">05</span>
+          <h3>Collectibles</h3>
+          <p>Replica Keys, potion bottles, plushies, figurines, and collector boxes.</p>
+        </article>
+
+        <article class="card">
+          <span class="card-label">06</span>
+          <h3>Digital Products</h3>
+          <p>E-books, audiobooks, printables, brushes, fonts, and digital stickers.</p>
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- CART TESTING -->
+
+    <section>
+
+      <div class="section-heading">
+        <p class="eyebrow">Website Testing</p>
+        <h2>Shopping Cart Prototype</h2>
+      </div>
+
+      <p class="section-intro">
+        Temporary products for testing cart functionality.
+        These are not real products.
+      </p>
+
+      <div class="grid">
+
+        <article class="card">
+
+          <span class="card-label">Test Product</span>
+          <h3>Test Sticker Sheet</h3>
+          <p class="price">$2.00</p>
+
+          <button class="add-to-cart"
+            data-name="Test Sticker Sheet"
+            data-price="2.00"
+            type="button">
+            Add to Cart
+          </button>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-label">Test Product</span>
+          <h3>Test Bookmark</h3>
+          <p class="price">$3.00</p>
+
+          <button class="add-to-cart"
+            data-name="Test Bookmark"
+            data-price="3.00"
+            type="button">
+            Add to Cart
+          </button>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-label">Test Product</span>
+          <h3>Test Digital Journal</h3>
+          <p class="price">$5.00</p>
+
+          <button class="add-to-cart"
+            data-name="Test Digital Journal"
+            data-price="5.00"
+            type="button">
+            Add to Cart
+          </button>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- STORE STATUS -->
+
+    <section class="about-section">
+
+      <div class="card featured">
+
+        <p class="eyebrow">Stay Tuned</p>
+
+        <h2>Collections Are in Development</h2>
+
+        <p>
+          The shop is not yet open for purchases.
+          New products and collections will be announced
+          as they are completed.
+        </p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+
+  <footer class="site-footer">
+
+    <p>
+      © <span id="current-year"></span> Rose Vale Studio.
+      All original characters, stories, artwork, and worlds are protected.
+    </p>
+
+  </footer>
+
+
+  <!-- FLOATING CART -->
+
+  <a href="cart.html"
+    class="floating-cart"
+    aria-label="Open shopping cart">
+
+    <img src="shopping-cart.png" alt="Vale sitting in a shopping cart">
+
+    <span class="cart-count">0</span>
+
+  </a>
+
+
+  <!-- SCRIPTS -->
+
+  <script>
+
+    const dropdowns = document.querySelectorAll(".dropdown");
+    const currentYear = document.getElementById("current-year");
+
+    currentYear.textContent = new Date().getFullYear();
+
+    dropdowns.forEach(dropdown => {
+
+      const button = dropdown.querySelector(".dropbtn");
+      const menu = dropdown.querySelector(".dropdown-content");
+
+      button.addEventListener("click", function () {
+
+        const isOpen = menu.classList.toggle("show");
+
+        button.setAttribute("aria-expanded", String(isOpen));
+
+        dropdowns.forEach(otherDropdown => {
+
+          if (otherDropdown !== dropdown) {
+            otherDropdown.querySelector(".dropdown-content").classList.remove("show");
+            otherDropdown.querySelector(".dropbtn").setAttribute("aria-expanded", "false");
+          }
+
+        });
+
+      });
+
+      document.addEventListener("click", function (event) {
+
+        if (!dropdown.contains(event.target)) {
+          menu.classList.remove("show");
+          button.setAttribute("aria-expanded", "false");
+        }
+
+      });
+
+      document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Escape") {
+          menu.classList.remove("show");
+          button.setAttribute("aria-expanded", "false");
+          button.focus();
+        }
+
+      });
+
+    });
+
+  </script>
+
+  <script src="cart.js"></script>
+
+</body>
+</html>

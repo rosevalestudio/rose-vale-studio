@@ -1,0 +1,426 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Vote on upcoming Rose Vale Studio merchandise, special collections, and community events."
+  >
+
+  <meta name="theme-color" content="#713D50">
+
+  <title>Voting & Events | Rose Vale Studio</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="favicon.png">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header class="site-header">
+
+    <a href="index.html" class="logo-link" aria-label="Rose Vale Studio home">
+      <img
+        src="rosevale.PNG"
+        alt="Rose Vale Studio logo"
+        class="logo"
+      >
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="shop.html">Shop</a>
+
+      <!-- PROJECTS DROPDOWN -->
+
+      <div class="dropdown">
+
+        <button
+          class="dropbtn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="projects-menu"
+        >
+          Projects <span aria-hidden="true">✦</span>
+        </button>
+
+        <div class="dropdown-content" id="projects-menu">
+
+          <a href="The Law of the Thirteenth Clock.html">
+            The Law of the Thirteenth Clock
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- COMMUNITY DROPDOWN -->
+
+      <div class="dropdown">
+
+        <button
+          class="dropbtn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="community-menu"
+        >
+          Community <span aria-hidden="true">✦</span>
+        </button>
+
+        <div class="dropdown-content" id="community-menu">
+
+          <a href="guest-board.html">Guest Board</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="voting.html" aria-current="page">Voting & Events</a>
+
+        </div>
+
+      </div>
+
+      <a href="devlog.html">Dev Log</a>
+
+    </nav>
+
+  </header>
+
+
+  <!-- MAIN CONTENT -->
+
+  <main class="voting-page">
+
+    <!-- INTRODUCTION -->
+
+    <section class="about-hero">
+
+      <p class="eyebrow">Community Participation</p>
+
+      <h1>Voting & Events</h1>
+
+      <p class="hero-text">
+        Your opinions help shape the future of Rose Vale Studio.
+        Vote on merchandise ideas, special collections, and
+        upcoming community events.
+      </p>
+
+    </section>
+
+
+    <!-- CURRENT POLL -->
+
+    <section class="about-section">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">Have Your Say</p>
+
+        <h2>Current Community Poll</h2>
+
+      </div>
+
+      <div class="card featured">
+
+        <span class="status-label">Current Poll</span>
+
+        <h2>Which product should we develop next?</h2>
+
+        <p>
+          Help decide which merchandise concept should receive
+          attention first. Select one option and cast your vote.
+        </p>
+
+        <form id="vote-form">
+
+          <fieldset>
+
+            <legend>Select your favorite</legend>
+
+            <label class="vote-option">
+              <input
+                type="radio"
+                name="vote"
+                value="Sticker Sheets"
+                required
+              >
+              Sticker Sheets
+            </label>
+
+            <label class="vote-option">
+              <input
+                type="radio"
+                name="vote"
+                value="Acrylic Keychains"
+              >
+              Acrylic Keychains
+            </label>
+
+            <label class="vote-option">
+              <input
+                type="radio"
+                name="vote"
+                value="Character Standees"
+              >
+              Character Standees
+            </label>
+
+            <label class="vote-option">
+              <input
+                type="radio"
+                name="vote"
+                value="Collectible Boxes"
+              >
+              Collectible Boxes
+            </label>
+
+          </fieldset>
+
+          <button type="submit" class="button">
+            Cast My Vote
+          </button>
+
+        </form>
+
+        <p class="section-intro">
+          Voting is currently a demonstration feature.
+          Results are stored locally in your browser.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- VOTING RESULTS -->
+
+    <section class="about-section">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">Community Results</p>
+
+        <h2>Voting Results</h2>
+
+      </div>
+
+      <div
+        id="vote-results"
+        aria-live="polite"
+      >
+        <p>
+          Results will appear here after votes are submitted.
+        </p>
+      </div>
+
+    </section>
+
+
+    <!-- FUTURE POLLS -->
+
+    <section class="about-section">
+
+      <div class="section-heading">
+
+        <p class="eyebrow">Coming Up</p>
+
+        <h2>Future Community Polls</h2>
+
+      </div>
+
+      <div class="grid">
+
+        <article class="card">
+
+          <span class="tag">Future Poll</span>
+
+          <h3>Special Merchandise</h3>
+
+          <p>
+            Vote on limited-edition merchandise, character
+            collectibles, seasonal products, and special
+            studio releases.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <span class="tag">Future Poll</span>
+
+          <h3>Community Events</h3>
+
+          <p>
+            Help choose future studio activities, creative
+            challenges, seasonal celebrations, and community
+            events.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <span class="tag">Future Poll</span>
+
+          <h3>Creative Ideas</h3>
+
+          <p>
+            Share your preferences on future artwork,
+            character merchandise, book-related products,
+            and special collections.
+          </p>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- COMMUNITY NOTE -->
+
+    <section class="about-section">
+
+      <div class="card">
+
+        <p class="eyebrow">A Note to Visitors</p>
+
+        <h2>Your Voice Matters</h2>
+
+        <p>
+          Community voting helps Rose Vale Studio understand
+          which ideas visitors are most interested in seeing.
+        </p>
+
+        <p>
+          Poll results are used as guidance for future
+          development. A winning option does not guarantee
+          that a product or event will be produced.
+        </p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+
+  <footer class="site-footer">
+
+    <p>
+      © <span id="current-year"></span> Rose Vale Studio.
+      All original stories, characters, artwork, and worlds are protected.
+    </p>
+
+  </footer>
+
+
+  <!-- SCRIPTS -->
+
+  <script src="community.js"></script>
+
+  <script>
+
+    // Automatic copyright year
+
+    document.getElementById("current-year").textContent =
+      new Date().getFullYear();
+
+
+    // Dropdown functionality
+
+    const dropdowns = document.querySelectorAll(".dropdown");
+
+    dropdowns.forEach(function(dropdown) {
+
+      const button = dropdown.querySelector(".dropbtn");
+      const menu = dropdown.querySelector(".dropdown-content");
+
+      button.addEventListener("click", function(event) {
+
+        event.stopPropagation();
+
+        const isOpen = menu.classList.toggle("show");
+
+        button.setAttribute(
+          "aria-expanded",
+          String(isOpen)
+        );
+
+        dropdowns.forEach(function(otherDropdown) {
+
+          if (otherDropdown !== dropdown) {
+
+            otherDropdown
+              .querySelector(".dropdown-content")
+              .classList.remove("show");
+
+            otherDropdown
+              .querySelector(".dropbtn")
+              .setAttribute("aria-expanded", "false");
+
+          }
+
+        });
+
+      });
+
+    });
+
+
+    // Close dropdowns when clicking elsewhere
+
+    document.addEventListener("click", function(event) {
+
+      dropdowns.forEach(function(dropdown) {
+
+        if (!dropdown.contains(event.target)) {
+
+          dropdown
+            .querySelector(".dropdown-content")
+            .classList.remove("show");
+
+          dropdown
+            .querySelector(".dropbtn")
+            .setAttribute("aria-expanded", "false");
+
+        }
+
+      });
+
+    });
+
+
+    // Close dropdowns with Escape
+
+    document.addEventListener("keydown", function(event) {
+
+      if (event.key === "Escape") {
+
+        dropdowns.forEach(function(dropdown) {
+
+          dropdown
+            .querySelector(".dropdown-content")
+            .classList.remove("show");
+
+          dropdown
+            .querySelector(".dropbtn")
+            .setAttribute("aria-expanded", "false");
+
+        });
+
+      }
+
+    });
+
+  </script>
+
+</body>
+</html>
